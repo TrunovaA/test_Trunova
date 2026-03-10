@@ -1,0 +1,8 @@
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\bin\Debug\10,03гетхаб.exe.config
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\bin\Debug\10,03гетхаб.exe
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\bin\Debug\10,03гетхаб.pdb
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\obj\Debug\10,03гетхаб.csproj.AssemblyReference.cache
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\obj\Debug\10,03гетхаб.csproj.SuggestedBindingRedirects.cache
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\obj\Debug\10,03гетхаб.csproj.CoreCompileInputs.cache
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\obj\Debug\10,03гетхаб.exe
+C:\Users\student\Documents\24-КИС-1\Трунова\на1003\10,03гетхаб\obj\Debug\10,03гетхаб.pdb
